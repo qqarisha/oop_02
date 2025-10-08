@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/oop_02_test.dir/src/Six.cpp.o CMakeFiles/oop_02_test.dir/test/test_six.cpp.o -o oop_02_test  /usr/lib/x86_64-linux-gnu/libgtest.a /usr/lib/x86_64-linux-gnu/libgtest_main.a /usr/lib/x86_64-linux-gnu/libgtest.a 
