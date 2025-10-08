@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/oop_02_main.dir/src/Six.cpp.o CMakeFiles/oop_02_main.dir/main.cpp.o -o oop_02_main 

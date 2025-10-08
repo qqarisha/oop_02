@@ -1,5 +1,0 @@
-/mnt/d/OOP_labs/laba2/build/CMakeFiles/oop_02_main.dir
-/mnt/d/OOP_labs/laba2/build/CMakeFiles/oop_02_test.dir
-/mnt/d/OOP_labs/laba2/build/CMakeFiles/test.dir
-/mnt/d/OOP_labs/laba2/build/CMakeFiles/edit_cache.dir
-/mnt/d/OOP_labs/laba2/build/CMakeFiles/rebuild_cache.dir
